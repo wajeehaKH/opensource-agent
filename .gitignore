@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+__init____/
+*.py[cod]
+*$py.class
+.env

@@ -189,17 +189,6 @@ app/
     Reserved for future orchestration workflows.
 	
 ## Design Decisions
-Decision
-
-Separate API, business logic, persistence, GitHub integration, and AI components.
-
-Reason
-
-Clear separation of concerns
-Easier testing
-Easier maintenance
-Independent evolution of components
-Local LLM
 
 Decision
 
